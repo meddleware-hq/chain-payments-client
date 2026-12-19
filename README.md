@@ -1,6 +1,6 @@
 # @meddleware/chain-payments-client
 
-Checkout-side SDK for [Chain Payments](https://github.com/meddleware-org/chain-payments-service): read a checkout session,
+Checkout-side SDK for [Chain Payments](https://github.com/meddleware-hq/chain-payments-service): read a checkout session,
 get an exact signed quote, build the payment transaction for the buyer's wallet, submit the digest, wait for confirmation.
 
 ```ts
