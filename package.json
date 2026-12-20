@@ -32,6 +32,7 @@
   "scripts": {
     "build": "rm -rf dist && tsc -p tsconfig.build.json",
     "prepublishOnly": "npm run build",
+    "check:versions": "node scripts/check-versions.mjs",
     "type-check": "tsc --noEmit",
     "test": "vitest run",
     "lint:js": "eslint .",
@@ -46,6 +47,7 @@
     }
   },
   "devDependencies": {
+    "jsr": "0.16.1",
     "@mysten/sui": "^3.1.1",
     "@types/node": "~26.6.5",
     "eslint": "^10.11.0",

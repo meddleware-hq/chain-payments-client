@@ -1,0 +1,19 @@
+{
+  "$schema": "https://jsr.io/schema/config-file.v1.json",
+  "name": "@meddleware/chain-payments-client",
+  "version": "0.0.4",
+  "license": "0BSD",
+  "exports": {
+    ".": "./src/index.ts",
+    "./sui": "./src/sui.ts"
+  },
+  "publish": {
+    "include": [
+      "src",
+      "README.md",
+      "LICENSE",
+      "CHANGELOG.md",
+      "jsr.json"
+    ]
+  }
+}
