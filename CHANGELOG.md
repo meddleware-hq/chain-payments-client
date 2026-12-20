@@ -1,14 +1,12 @@
 # Changelog
 
-## Unreleased
+## [0.0.5] - 2026-12-20
 
 ### Changed
 
 - Peer dependency `@mysten/sui` is `^3.0.0` (it was `^2.35.0`); tested on 3.1.2. A breaking change for consumers, who move together (FU-0229, D169); no source change was needed (type-check, 9 tests, build and lint pass).
 
 - `package-lock.json`: minimatch 11.0.12 (the low advisory GHSA-3924-r96c-gp9w covered 11.0.6 to 11.0.9); `npm audit` reports 0 vulnerabilities.
-
-## [Unreleased]
 
 ### Added
 
