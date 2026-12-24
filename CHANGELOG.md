@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+
+- CI: a release reads the green CI result instead of running CI again.
+
 ## [0.0.5] - 2026-12-20
 
 ### Changed
